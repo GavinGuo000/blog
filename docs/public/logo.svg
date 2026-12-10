@@ -1,0 +1,74 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101B55"/>
+      <stop offset="100%" stop-color="#080B2C"/>
+    </linearGradient>
+    <linearGradient id="main" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#16D9F5"/>
+      <stop offset="48%" stop-color="#1677FF"/>
+      <stop offset="100%" stop-color="#A52EFF"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#17E5F5"/>
+      <stop offset="55%" stop-color="#238BFF"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#28D8F5"/>
+      <stop offset="100%" stop-color="#922EFF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+
+  <!-- Bold G symbol -->
+  <path d="M354 137
+    A163 163 0 1 0 390 301
+    L390 249
+    L291 249
+    L291 307
+    L326 307
+    A105 105 0 1 1 328 165
+    Z" fill="url(#main)"/>
+
+  <!-- Orbit -->
+  <path d="M76 322
+    C102 412 255 431 390 350
+    C325 395 176 403 111 345
+    C96 332 91 321 95 302 Z"
+    fill="url(#orbit)"/>
+
+  <!-- Mountain -->
+  <path d="M115 311 L195 220 L229 254
+    L285 172 L365 270 L316 270
+    L285 226 L231 292 L197 261 L151 311 Z"
+    fill="#F1FAFF"/>
+
+  <!-- Moon -->
+  <circle cx="329" cy="149" r="27" fill="#FFF0B8"/>
+
+  <!-- Code panel -->
+  <path d="M301 287 Q301 273 315 273
+    L421 273 Q435 273 431 288
+    L413 379 Q410 392 397 392
+    L283 392 Q270 392 274 378 Z"
+    fill="url(#panel)"/>
+
+  <!-- Code symbol -->
+  <g fill="none" stroke="#FFFFFF"
+     stroke-width="12" stroke-linecap="round"
+     stroke-linejoin="round">
+    <path d="M332 309 L312 332 L332 354"/>
+    <path d="M382 309 L402 332 L382 354"/>
+    <path d="M371 302 L347 361"/>
+  </g>
+
+  <!-- Digital pixels -->
+  <rect x="390" y="72" width="34" height="34" rx="7" fill="#13D9F5"/>
+  <rect x="432" y="120" width="22" height="22" rx="5" fill="#258AFF"/>
+  <rect x="390" y="154" width="25" height="25" rx="5" fill="#278FFF"/>
+  <rect x="351" y="91" width="20" height="20" rx="4" fill="#8B5CF6"/>
+</svg>

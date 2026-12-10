@@ -1,0 +1,39 @@
+name: Deploy VitePress Site
+
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build website
+        run: npm run docs:build
+
+      # 仅把构建产物推送到 GavinGuo000.github.io 仓库（该仓库只存静态站点）
+      - name: Deploy dist to github.io repo
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          repository-name: GavinGuo000/GavinGuo000.github.io
+          branch: main
+          folder: docs/.vitepress/dist
+          clean: true
+          token: ${{ secrets.DEPLOY_TOKEN }}
