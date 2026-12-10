@@ -13,7 +13,7 @@ export interface Post {
 function toPost(raw: ContentData): Post {
   const fm = raw.frontmatter as Record<string, any>
   return {
-    title: fm.title || raw.title || '未命名文章',
+    title: fm.title || '未命名文章',
     url: raw.url,
     date: fm.date ? new Date(fm.date).toISOString().slice(0, 10) : '',
     description: fm.description,
@@ -41,5 +41,5 @@ export default createContentLoader(
         .filter((p) => !/\/(frontend|backend|bigdata|ai|computer-science|devops)\/$/.test(p.url))
         .sort((a, b) => (b.date || '').localeCompare(a.date || ''))
     }
-  }
+  } as any
 )
