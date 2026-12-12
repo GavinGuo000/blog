@@ -12,16 +12,16 @@ description: 前端、后端、大数据、AI、系统架构与项目管理能�
 | 框架 | Vue 3、React、Nuxt、Next.js |
 | 语言 | TypeScript、JavaScript（ES6+） |
 | 工程化 | Vite、Webpack、pnpm、Monorepo、PostCSS |
-| 架构 | 微前端、组件化设计、前端性能优化、Service Worker |
+| 架构 | 微前端、组件化设计、前端性能优化、模块联邦 |
 | 状态管理 | Pinia、Vuex、Redux、Zustand |
 
 ## 后端开发能力
 
 | 方向 | 技术 |
 | --- | --- |
-| 语言 | Java、Node.js、Golang、Python |
-| 框架 | Spring Boot / Cloud、NestJS、Gin |
-| 数据库 | MySQL、Redis、MongoDB、Elasticsearch |
+| 语言 | Java、Node.js、Python |
+| 框架 | Spring Boot 、Spring Cloud、Koa|
+| 数据库 | MySQL、Redis |
 | 消息队列 | Kafka、RocketMQ、RabbitMQ |
 | 微服务 | Nacos、Gateway、OpenFeign、Sentinel、Seata |
 
@@ -30,7 +30,7 @@ description: 前端、后端、大数据、AI、系统架构与项目管理能�
 | 方向 | 技术 |
 | --- | --- |
 | 基础框架 | Hadoop（HDFS / YARN / MapReduce） |
-| 数据计算 | Hive、Spark、Flink |
+| 数据计算 | Spark、Flink |
 | 数据存储 | Doris、ClickHouse、HBase |
 | 数据集成 | Kafka、Flume、DataX、Canal |
 | 数据仓库 | 维度建模、数仓分层（ODS/DWD/DWS/ADS）、数据治理 |

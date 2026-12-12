@@ -13,7 +13,7 @@ description: 全栈开发工程师 → 技术架构与项目管理 → AI 工程
   :items="[
     {
       period: '20XX - 至今',
-      title: 'AI 工程与科研探索',
+      title: '研发工程师',
       org: '（公司 / 机构名称待补充）',
       desc: '开展大语言模型应用与 AI 研究：多智能体知识图谱构建（AiderVer-KE）、多尺度时间序列预测（MS-MoE）、RAG 知识库问答系统、智能诊断 Agent 等。'
     },

@@ -12,20 +12,13 @@ const GITHUB_URL = 'https://github.com/GavinGuo000/GavinGuo000.github.io'
 const nav = [
   { text: '首页', link: '/' },
   { text: '关于我', link: '/about/' },
-  {
-    text: '技术体系',
-    items: [
-      { text: 'Frontend 前端', link: '/frontend/' },
-      { text: 'Backend 后端', link: '/backend/' },
-      { text: 'Big Data 大数据', link: '/bigdata/' },
-      { text: 'AI 人工智能', link: '/ai/' },
-      { text: 'Computer Science 计算机基础', link: '/computer-science/' },
-      { text: 'DevOps 云原生', link: '/devops/' }
-    ]
-  },
-  { text: '项目实践', link: '/projects/' },
-  { text: '科研成果', link: '/research/' },
-  { text: '博客文章', link: '/blog/' }
+  { text: 'Frontend', link: '/frontend/' },
+  { text: 'Backend', link: '/backend/' },
+  { text: 'Big Data', link: '/bigdata/' },
+  { text: 'AI人工智能', link: '/ai/' },
+  { text: '计算机基础', link: '/computer-science/' },
+  { text: 'DevOps', link: '/devops/' },
+  { text: '科研成果', link: '/research/' }
 ]
 
 // ===== 统一维护侧边栏 =====
@@ -141,25 +134,6 @@ const sidebar = {
       items: [{ text: 'GitHub Actions 自动化部署', link: '/devops/ci-cd/github-actions' }]
     }
   ],
-  '/projects/': [
-    { text: '项目总览', link: '/projects/' },
-    {
-      text: '企业级工程项目',
-      items: [
-        { text: '信息流广告平台', link: '/projects/advertising-platform' },
-        { text: '智慧城市综合管理平台', link: '/projects/smart-city' },
-        { text: '微前端架构改造', link: '/projects/micro-frontend' },
-        { text: '智能工单排查平台', link: '/projects/intelligent-diagnosis' }
-      ]
-    },
-    {
-      text: 'AI 项目',
-      items: [
-        { text: 'AiderVer-KE 知识图谱构建系统', link: '/projects/aiderver-ke' },
-        { text: 'MS-MoE 时间序列预测模型', link: '/projects/ms-moe' }
-      ]
-    }
-  ],
   '/research/': [
     {
       text: '科研成果',
@@ -167,15 +141,6 @@ const sidebar = {
         { text: '科研总览', link: '/research/' },
         { text: '研究方向', link: '/research/research-interests' },
         { text: '学术论文', link: '/research/publications' }
-      ]
-    }
-  ],
-  '/blog/': [
-    {
-      text: '博客文章',
-      items: [
-        { text: '全部文章', link: '/blog/' },
-        { text: '文章写作规范', link: '/blog/writing-guide' }
       ]
     }
   ]
