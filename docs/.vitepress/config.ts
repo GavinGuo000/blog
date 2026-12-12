@@ -280,10 +280,6 @@ export default withMermaid(
         pattern: `${GITHUB_URL}/edit/main/docs/:path`,
         text: '在 GitHub 上编辑此页'
       },
-      footer: {
-        message: '基于 VitePress 构建',
-        copyright: 'Copyright © 2026 Gavin'
-      },
       docFooter: { prev: '上一篇', next: '下一篇' },
       lastUpdatedText: '最后更新',
       darkModeSwitchLabel: '主题',

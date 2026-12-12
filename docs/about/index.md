@@ -33,4 +33,4 @@ description: Gavin —— 全栈工程师与 AI 研究者的个人介绍
 ## 联系方式
 
 - GitHub：[https://github.com/gavinguo](https://github.com/gavinguo)
-- Email：gavinguo@example.com（待补充）
+- Email：gavinguo2000@gmail.com（欢迎联系我）
